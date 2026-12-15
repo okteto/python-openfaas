@@ -7,7 +7,7 @@ In this post we'll talk about how to build a python-based function with OpenFaaS
 1. Create a [free Okteto Cloud account](https://cloud.okteto.com)
 1. Install the [OpenFaaS cli](https://docs.openfaas.com/cli/install/)
 1. Docker running on your local machine
-1. Download and configure your Okteto Cloud [Kubernetes credentials](https://okteto.com/docs/cloud/credentials)
+1. Download and configure your Okteto Cloud [Kubernetes credentials](https://www.okteto.com/docs/user-settings/setup/)
 
 ## Steps
 
